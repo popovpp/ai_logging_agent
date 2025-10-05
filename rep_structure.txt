@@ -1,0 +1,10 @@
+ai_logging_agent/
+│
+├── agent_core.py               # Основной функционал агента: анализ кода, инструментирование, рефакторинг, LibCST
+├── agent_llm.py                # Работа с LLM, кеширование, rate-limiting
+├── agent_gui.py                # GUI multi-file workflow с редактированием и применением логов
+├── agent_pipeline.py           # Passive и Active режимы, объединение всего workflow
+├── .agent_suggestions.json     # Автогенерируемый файл с предложениями агента
+├── fine_tuning_dataset.jsonl   # Автоматически обновляемый датасет для fine-tuning
+├── requirements.txt            # Необходимые зависимости
+└── README.md
